@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-step Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/ee0d53b610.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="./logo24.png" alt="">
+        </div>
+
+        <div class="wrapper">
+            <header>Форма регистрации</header>
+
+            <div class="progress">
+                <div class="step">
+                    <p>Шаг 1</p>
+                    <div class="bullet">
+                        <span>1</span>
+                    </div>
+                    <div class="check fa-solid fa-check"></div>
+                </div>
+                <div class="step">
+                    <p>Шаг 2</p>
+                    <div class="bullet">
+                        <span>2</span>
+                    </div>
+                    <div class="check fa-solid fa-check"></div>
+                </div>
+                <div class="step">
+                    <p>Шаг 3</p>
+                    <div class="bullet">
+                        <span>3</span>
+                    </div>
+                    <div class="check fa-solid fa-check"></div>
+                </div>
+                <div class="step">
+                    <p>Шаг 4</p>
+                    <div class="bullet">
+                        <span>4</span>
+                    </div>
+                    <div class="check fa-solid fa-check"></div>
+                </div>
+            </div>
+
+            <div class="form-outer">
+                <form action="#">
+                    <!--! Первый шаг -->
+                    <div class="page slidepage">
+                        <div class="title">
+                            Основная информация:
+                        </div>
+                        <div class="field">
+                            <div class="label">Имя</div>
+                            <input type="text">
+                        </div>
+                        <div class="field">
+                            <div class="label">Фамилия</div>
+                            <input type="text">
+                        </div>
+                        <div class="field nextBtn">
+                            <button>Вперед</button>
+                        </div>
+                    </div>
+
+                    <!--! Второй шаг -->
+                    <div class="page">
+                        <div class="title">
+                            Контакты:
+                        </div>
+                        <div class="field">
+                            <div class="label">E-mail</div>
+                            <input type="text">
+                        </div>
+                        <div class="field">
+                            <div class="label">Телефон</div>
+                            <input type="number">
+                        </div>
+                        <div class="field btns">
+                            <button class="prev-1 prev">Назад</button>
+                            <button class="next-1 next">Вперед</button>
+                        </div>
+                    </div>
+
+                    <!--! Третий шаг -->
+                    <div class="page">
+                        <div class="title">
+                            Дата рождения и пол:
+                        </div>
+                        <div class="field">
+                            <div class="label">Дата рождения</div>
+                            <input type="text">
+                        </div>
+                        <div class="field">
+                            <div class="label">Пол</div>
+                            <select>
+                                <option>Мужчина</option>
+                                <option>Женщина</option>
+                            </select>
+                        </div>
+                        <div class="field btns">
+                            <button class="prev-2 prev">Назад</button>
+                            <button class="next-2 next">Вперед</button>
+                        </div>
+                    </div>
+
+                    <!--! Четвертый шаг -->
+                    <div class="page">
+                        <div class="title">
+                            Имя пользователя и пароль:
+                        </div>
+                        <div class="field">
+                            <div class="label">Имя пользователя</div>
+                            <input type="text">
+                        </div>
+                        <div class="field">
+                            <div class="label">Пароль</div>
+                            <input type="password">
+                        </div>
+                        <div class="field btns">
+                            <button class="prev-3 prev">Назад</button>
+                            <button class="submit next">Готово</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>        
+    </div>
+
+
+
+    <script src="./app.js"></script>
+</body>
+</html>

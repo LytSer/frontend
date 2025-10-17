@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    outline: none;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #0250c5, #d43f8d);
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.logo img {
+    max-width: 200px;
+    height: auto;
+}
+
+.wrapper {
+    width: 330px;
+    margin: 0 auto 50px;
+    padding: 40px 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.wrapper header {
+    font-size: 20px;
+    margin: 0 0 30px;
+}
+
+.wrapper .form-outer {
+    width: 100%;
+    overflow: hidden;    
+}
+
+.form-outer form {
+    display: flex;
+    width: 400%;
+}
+
+.form-outer form .page {
+    width: 25%;
+    transition: margin-left .3s ease-in-out;
+}
+
+.form-outer form .page .title {
+    font-size: 18px;
+}
+
+.form-outer form .page .field {
+    width: 100%;
+    height: 45px;
+    margin: 45px 0;
+    display: flex;
+    position: relative;
+}
+
+.form-outer form .page .field .label {
+    position: absolute;
+    top: -30px;
+    font-size: 18px;
+}
+
+.form-outer form .page .field input {
+    width: 100%;
+    height: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 18px;
+    padding-left: 15px;
+}
+
+.form-outer form .page .field button {
+    width: 100%;
+    height: calc(100% + 5px);
+    margin-top: -20px;
+    border: none;
+    border-radius: 5px;
+    background: #d43f8d;
+    color: #fff;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s ease-in-out;
+}
+
+.form-outer form .page .field button:hover {
+    background: #000;
+}
+
+.form-outer form .page .btns button {
+    margin-top: -20px!important;
+}
+
+form .page .btns button.prev {
+    margin-right: 3px;
+}
+
+form .page .btns button.next {
+    margin-left: 3px;
+}
+
+form .page .field select {
+    width: 100%;
+    padding-left: 15px;
+    font-size: 16px;
+}
+
+.wrapper .progress {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 0 30px;
+}
+
+.wrapper .progress .step {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+
+.progress .step p {
+    font-size: 16px;
+}
+
+.progress .step p.active {
+    color: #d43f8d;
+    transition: .3s;
+}
+
+.progress .step .bullet {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    font-size: 14px;
+    line-height: 1.5;
+    position: relative;
+    transition: .3s;
+}
+
+.progress .step .bullet.active {
+    border-color: #d43f8d;
+    background-color: #d43f8d;
+}
+
+.progress .step .bullet::before,
+.progress .step .bullet::after {
+    position: absolute;
+    bottom: 9px;
+    right: -48px;
+    content: "";
+    height: 3px;
+    width: 44px;
+    background: #262524;
+}
+
+.progress .step .bullet.active::after {
+    background: #d43f8d;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: animate .3s linear forwards;
+}
+
+@keyframes animate {
+    100% {
+        transform: scaleX(1);
+    }
+}
+
+.progress .step:last-child .bullet::before,
+.progress .step:last-child .bullet::after {
+    display: none;
+}
+
+.progress .step .bullet span {
+    font-size: 16px;
+    line-height: 1.5;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.progress .step .bullet.active span {
+    display: none;
+}
+
+.progress .step .check {
+    position: absolute;
+    left: 50%;
+    top: 65%;
+    transform: translate(-50%, -50%);
+    display: none;
+}
+
+.progress .step .check.active {
+    display: block;
+    color: #fff;
+}

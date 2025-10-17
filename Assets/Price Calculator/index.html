@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body onload='hideTotal()'>
+    <div class="container">
+        <div class="wrapper">
+            <form class="price-form" id="priceform" action="">
+                <h2 class="price-form__title">Рассчитать стоимость</h2>
+
+                <h4 class="price-form__subtitle">Категория транспортного средства</h4>
+                <div class="price-form__auto">
+                    <label class='radiolabel' onclick="calculateTotal()">
+                        <input type="radio"  name="selectedauto" value="Bike"/>
+                        Мотоцикл
+                    </label>                   
+                        
+                    <label class='radiolabel' onclick="calculateTotal()">
+                        <input type="radio"  name="selectedauto" value="Smallauto"/>
+                        Легковой автомобиль
+                    </label>
+
+                    <label class='radiolabel' onclick="calculateTotal()">
+                        <input type="radio"  name="selectedauto" value="Bigauto"/>
+                        Грузовой автомобиль
+                    </label>
+                </div>
+
+                <h4 class="price-form__subtitle">Выберете тип эвакуатора</h4>
+                <select class="towtruck" name="towtruck" id="towtruck" onchange="calculateTotal()">
+                    <option value="Type1">С гидравлической лебедкой</option>
+                    <option value="Type2">С манипулятором</option>
+                    <option value="Type3">С прямой платформой</option>
+                    <option value="Type4">С ломаной платформой</option>
+                    <option value="Type5">Со сдвижной платформой</option>
+                </select>
+<!--! ----------------------------------------
+                <h4 class="price-form__subtitle">Сколько колес заблокировано</h4>
+                <div class="price-form__wheels">
+                    <label class='radiolabel'>
+                        <input type="radio"  name="selectedwheels" value="none" checked/>
+                        Не заблокированы
+                    </label> 
+                    
+                    <label class='radiolabel'>
+                        <input type="radio"  name="selectedwheels" value="one" checked/>
+                        Одно колесо
+                    </label>
+
+                    <label class='radiolabel'>
+                        <input type="radio"  name="selectedwheels" value="two" checked/>
+                        Два колеса
+                    </label>
+
+                    <label class='radiolabel'>
+                        <input type="radio"  name="selectedwheels" value="three" checked/>
+                        Три колеса
+                    </label>
+
+                    <label class='radiolabel'>
+                        <input type="radio"  name="selectedwheels" value="all" checked/>
+                        Все колеса
+                    </label>                 
+                </div>
+-----------------------------------------------------------------------> 
+
+                <div class="total-price" id="totalPrice"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>

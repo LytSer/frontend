@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: max-content minmax(200px, 25%) min-content fit-content(150px);
+    grid-template-rows: 300px 200px 100px;
+}
+
+.item {
+    padding: 10px;
+    color: #fff;
+    text-align: center;
+}
